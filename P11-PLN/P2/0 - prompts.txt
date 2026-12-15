@@ -1,0 +1,6 @@
+Como experto en el procesado del lenguaje natural, podrías realizarme un análisis de dependencias de la oración "El árbitro expulsó al jugador en el minuto noventa"
+¿Podrías realizar la anotación parts-of-speech de la misma oración?
+¿Podrías proporcionarme su lematización?
+¿Y un análisis sintáctico de sus constituyentes?
+Realiza las siguientes tareas de anotación parts-of-speech, lematización, identificación de las entidades nombradas, análisis de dependencias y análisis de constituyentes de este texto entrecomillado "El Consejo Superior del Poder Judicial respaldó al juez García en su contencioso con la Fiscalía Provincial"
+Como experto en el procesado del lenguaje natural, realizarme un análisis de dependencias de estas oraciones en español, una en voz activa y la otra en voz pasiva. Debes seguir un modelo de dependencias universales y proporcionarme también la representación formal en formato CoNLL-U y las visualizaciones en SVG. Las oraciones son: "El árbitro expulsó al jugador" y "El jugador fue expulsado or el árbitro"

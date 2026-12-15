@@ -1,0 +1,28 @@
+# sent_id = 1
+# text = El Consejo Superior del Poder Judicial respaldó al juez García en su contencioso con la Fiscalía Provincial.
+# source = Anotación manual propuesta; no es salida automática de Stanford CoreNLP.
+# ner_scheme = BIO en MISC (NER); etiquetas PER y ORG.
+# constituency = (S (SN (Det El) (N Consejo) (Adj Superior) (SP (P de) (SN (Det el) (N Poder) (Adj Judicial)))) (SV (V respaldó) (SP (P a) (SN (Det el) (N juez) (NProp García))) (SP (P en) (SN (Det su) (N contencioso) (SP (P con) (SN (Det la) (N Fiscalía) (Adj Provincial)))))) (PUNCT .))
+1	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	NER=O
+2	Consejo	Consejo	PROPN	_	_	8	nsubj	_	NER=B-ORG
+3	Superior	Superior	PROPN	_	_	2	flat	_	NER=I-ORG
+4-5	del	_	_	_	_	_	_	_	_
+4	de	de	ADP	_	_	6	case	_	NER=I-ORG
+5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	NER=I-ORG
+6	Poder	Poder	PROPN	_	_	2	nmod	_	NER=I-ORG
+7	Judicial	Judicial	PROPN	_	_	6	flat	_	NER=I-ORG
+8	respaldó	respaldar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	NER=O
+9-10	al	_	_	_	_	_	_	_	_
+9	a	a	ADP	_	_	11	case	_	NER=O
+10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	NER=O
+11	juez	juez	NOUN	_	Gender=Masc|Number=Sing	8	obj	_	NER=O
+12	García	García	PROPN	_	_	11	appos	_	NER=B-PER
+13	en	en	ADP	_	_	15	case	_	NER=O
+14	su	su	DET	_	Number=Sing|Poss=Yes|PronType=Prs	15	det	_	NER=O
+15	contencioso	contencioso	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	NER=O
+16	con	con	ADP	_	_	18	case	_	NER=O
+17	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	NER=O
+18	Fiscalía	Fiscalía	PROPN	_	_	15	nmod	_	NER=B-ORG
+19	Provincial	Provincial	PROPN	_	_	18	flat	_	NER=I-ORG
+20	.	.	PUNCT	_	_	8	punct	_	NER=O
+
